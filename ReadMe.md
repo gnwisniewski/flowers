@@ -1,3 +1,6 @@
+# Archived
+Archived because it looks like 2025 is the last year of 20-something year tradition of selling flowers :(
+
 # Flowers
 A python script that scrapes data from a city websites checking for new content and updates.
 
